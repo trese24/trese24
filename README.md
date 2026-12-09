@@ -100,9 +100,15 @@
 
 **Anthropic Claude Academy**
 
-- [Introduction to evals](https://academy.claude.com/verify/0f64c0978a4dcf2ad1768e8aa302a509)
-- [Claude Code in action](https://academy.claude.com/verify/3dffc4220e43b8be4df1ea5e87f148fc)
-- [Claude Code 101](https://academy.claude.com/verify/57290cdfc02c44209f8d22b7f38660c1)
+<p>
+  Click a badge to verify it on Claude Academy.
+</p>
+
+<p align="center">
+  <a href="https://academy.claude.com/verify/0f64c0978a4dcf2ad1768e8aa302a509"><img src="assets/claude-academy/introduction-to-evals.jpg" width="31%" alt="Introduction to evals — Claude Academy completion badge" /></a>
+  <a href="https://academy.claude.com/verify/3dffc4220e43b8be4df1ea5e87f148fc"><img src="assets/claude-academy/claude-code-in-action.jpg" width="31%" alt="Claude Code in action — Claude Academy completion badge" /></a>
+  <a href="https://academy.claude.com/verify/57290cdfc02c44209f8d22b7f38660c1"><img src="assets/claude-academy/claude-code-101.jpg" width="31%" alt="Claude Code 101 — Claude Academy completion badge" /></a>
+</p>
 
 ---
 
