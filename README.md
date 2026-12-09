@@ -96,6 +96,16 @@
 
 ---
 
+# Course Completion
+
+**Anthropic Claude Academy**
+
+- [Introduction to evals](https://academy.claude.com/verify/0f64c0978a4dcf2ad1768e8aa302a509)
+- [Claude Code in action](https://academy.claude.com/verify/3dffc4220e43b8be4df1ea5e87f148fc)
+- [Claude Code 101](https://academy.claude.com/verify/57290cdfc02c44209f8d22b7f38660c1)
+
+---
+
 # GitHub Statistics
 
 <p align="center">
